@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Storage Alert</title>
+</head>
+<style>
+body {
+  display: flex;
+  justify-content:center;
+  align-items:center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-image: url("https://pivot.quebec/wp-content/uploads/2026/01/Cyber-Israel-Qc.png");
+   margin: 0px;
+  }
+  .alert-container {
+    max-width: 400px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-size: 14px;
+  
+  }
+  .alert-header {
+    background-color: #AD7C7B;
+    color:Black;
+    padding: 15px 20px;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing:3px;
+  }
+  .alert-title {
+    background-color: #B89D9C;
+    color: Black;
+    font-weight: bold;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+  }
+  .alert-subtitle {
+    background-color: #B89D9C;
+    color:Black;
+    text-align: center;
+    padding-bottom: 17px;
+    font-size: 14px;
+  }
+  .alert-body {
+    background-color: #F0E9E9;
+    padding: 15px;
+    color: Black;
+  }
+  .alert-body ul {
+    list-style: none;
+    padding: 0;
+  }
+  .alert-body li {
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .alert-body li::before {
+    content: "?? ";
+    color: #9E8F8E;
+  }
+  .alert-action {
+    background-color: #D19B9B;
+    padding: 15px;
+    text-align: center;
+    border: none;
+    color:Black;
+    padding: 10px 30px;
+    font-weight: 0;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 3px;
+  }
+  .alert-footer {
+   background-color: #AB9898;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 10px;
+    color: #000000;
+  }
+  .alert-footer a {
+    color:#8C1919;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+</style>
+<body>
+
+<div class="alert-container">
+  <div class="alert-header">SYSTEM ALERT •</div>
+  <div class="alert-title">Cloud Services Disabled</div>
+  <div class="alert-subtitle">Your storage limit has been reached.</div>
+  <div class="alert-body">
+    <p>We have paused all upload and sync activities for your account. New data is not being saved.</p>
+    <ul>
+      <li>Photo Backup Paused</li>
+      <li>Drive Uploads Blocked</li>
+      <li>Email Attachments Disabled</li>
+    </ul>
+  </div>
+  <div class="alert-action">
+    <button>Reactivate Storage Now</button>
+  </div>
+  <div class="alert-footer">
+    To restore full service functionality, you must upgrade your storage plan or free up space immediately.<br />
+    <a href="#">Unsubscribe from alerts</a>
+  </div>
+</div>
+
+</body>
+</html>
